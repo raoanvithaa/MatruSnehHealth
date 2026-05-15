@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಮಾತೃ-ಸ್ನೇಹ ಆರೋಗ್ಯ</string>
+
+    <string name="tab_kick_counter">ಲಾತೆ ಎಣಿಕೆ</string>
+    <string name="tab_danger_signs">ಅಪಾಯ ಸೂಚನೆಗಳು</string>
+    <string name="tab_nutrition">ಪೋಷಣಾ ಪ್ಲೇಟ್</string>
+    <string name="tab_weekly_kicks">ವಾರದ ಲಾತೆಗಳು</string>
+
+    <string name="action_language_toggle">ಭಾಷೆ</string>
+    <string name="language_en">EN</string>
+    <string name="language_kn">KN</string>
+
+    <string name="kick_button_label">ಮಗು ಚಲಿಸಿದಾಗ ಒತ್ತಿರಿ</string>
+    <string name="kick_logged">ಲಾತೆ ದಾಖಲಾಗಿದೆ</string>
+    <string name="kick_debounced">ಸ್ವಲ್ಪ ಕಾಯಿರಿ…</string>
+    <string name="kicks_total">ಒಟ್ಟು ಲಾತೆಗಳು: %1$d</string>
+
+    <string name="primary_emergency_contact">ತುರ್ತು ಸಂಪರ್ಕ</string>
+    <string name="no_emergency_contact">ತುರ್ತು ಸಂಪರ್ಕ ಉಳಿಸಲಾಗಿಲ್ಲ</string>
+    <string name="add_or_update_contact">ಸಂಪರ್ಕ ಸೇರಿಸಿ / ನವೀಕರಿಸಿ</string>
+    <string name="contact_name">ಹೆಸರು</string>
+    <string name="contact_phone">ಫೋನ್</string>
+    <string name="save_contact">ಉಳಿಸಿ</string>
+    <string name="call_now">ಒತ್ತಿ ಕರೆ ಮಾಡಿ</string>
+
+    <string name="danger_signs_intro">ಇವುಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ಇದ್ದರೆ ತಕ್ಷಣ ಕರೆ ಮಾಡಿ ಅಥವಾ ಹತ್ತಿರದ ಆರೋಗ್ಯ ಕೇಂದ್ರಕ್ಕೆ ಹೋಗಿ.</string>
+    <string name="danger_sign_high_swelling">ಹೆಚ್ಚಿನ ಊತ (ಕೈ/ಮುಖ)</string>
+    <string name="danger_sign_heavy_bleeding">ತೀವ್ರ ರಕ್ತಸ್ರಾವ</string>
+    <string name="danger_sign_severe_headache">ತೀವ್ರ ತಲೆನೋವು / ಮಂಕು ದೃಷ್ಟಿ</string>
+    <string name="danger_sign_high_fever">ಹೆಚ್ಚು ಜ್ವರ</string>
+    <string name="danger_sign_reduced_movement">ಮಗು ಕಡಿಮೆ ಚಲನೆ</string>
+
+    <string name="nutrition_intro">ತಾಯಿಯು ದಿನವೂ ಈ ಆಹಾರಗಳನ್ನು ಸೇರಿಸಬೇಕು (ಇಂದು ಸೇವಿಸಿದವುಗಳನ್ನು ಟಿಕ್ ಮಾಡಿ).</string>
+    <string name="food_ragi">ರಾಗಿ</string>
+    <string name="food_greens">ಸೊಪ್ಪು (ಹಸಿರು ತರಕಾರಿ)</string>
+    <string name="food_pulses">ಬೇಳೆ / ಬೇಳೆಕಾಳು</string>
+    <string name="food_milk">ಹಾಲು / ಮೊಸರು</string>
+    <string name="food_fruits">ಹಣ್ಣುಗಳು</string>
+    <string name="food_eggs">ಮೊಟ್ಟೆ (ಸ್ವೀಕಾರ್ಯವಾದರೆ)</string>
+    <string name="food_nuts">ಕಾಯಿಗಳು / ಬೀಜಗಳು</string>
+    <string name="food_water">ಸಾಕಷ್ಟು ನೀರು ಕುಡಿಯಿರಿ</string>
+
+    <string name="weekly_kicks_intro">ಪ್ರತಿ ಗಂಟೆಯ ಲಾತೆಗಳು (ಕೊನೆಯ 7 ದಿನಗಳು)</string>
+    <string name="hour">ಗಂಟೆ</string>
+    <string name="kicks">ಲಾತೆಗಳು</string>
+
+    <string name="login_title">ಸ್ವಾಗತ</string>
+    <string name="login_subtitle">ಮುಂದುವರಿಸಲು ನಿಮ್ಮ ಹೆಸರು ಮತ್ತು ಫೋನ್ ನಮೂದಿಸಿ.</string>
+    <string name="login_button">ಮುಂದುವರಿಸಿ</string>
+
+    <string name="section_checkups">ಮುಂದಿನ ಪರಿಶೀಲನೆಗಳು</string>
+    <string name="no_checkups">ಇನ್ನೂ ಪರಿಶೀಲನೆಗಳನ್ನು ಉಳಿಸಲಾಗಿಲ್ಲ</string>
+    <string name="add_checkup">ಪರಿಶೀಲನೆ ಸೇರಿಸಿ</string>
+    <string name="checkup_title">ಶೀರ್ಷಿಕೆ</string>
+    <string name="checkup_date">ದಿನಾಂಕ</string>
+    <string name="save">ಉಳಿಸಿ</string>
+
+    <string name="section_ai_advice">AI ಸಲಹೆ</string>
+    <string name="ai_hint">ಪೋಷಣೆ, ಅಪಾಯ ಸೂಚನೆಗಳು ಅಥವಾ ಪರಿಶೀಲನೆಗಳ ಬಗ್ಗೆ ಪ್ರಶ್ನಿಸಿ…</string>
+    <string name="send">ಕಳುಹಿಸಿ</string>
+    <string name="ai_loading">ಆಲೋಚಿಸುತ್ತಿದೆ…</string>
+    <string name="ai_offline_fallback">ಈಗ Gemini ಲಭ್ಯವಿಲ್ಲ. ಆಫ್‌ಲೈನ್ ಸಲಹೆ ತೋರಿಸಲಾಗುತ್ತಿದೆ.</string>
+    <string name="ai_error_prefix">AI ದೋಷ:</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matru-Sneh Health</string>
+
+    <string name="tab_kick_counter">Kick Counter</string>
+    <string name="tab_danger_signs">Danger Signs</string>
+    <string name="tab_nutrition">Nutrition Plate</string>
+    <string name="tab_weekly_kicks">Weekly Kicks</string>
+
+    <string name="action_language_toggle">Language</string>
+    <string name="language_en">EN</string>
+    <string name="language_kn">KN</string>
+
+    <string name="kick_button_label">Tap when baby moves</string>
+    <string name="kick_logged">Kick logged</string>
+    <string name="kick_debounced">Please wait a moment…</string>
+    <string name="kicks_total">Total kicks: %1$d</string>
+
+    <string name="primary_emergency_contact">Emergency contact</string>
+    <string name="no_emergency_contact">No emergency contact saved</string>
+    <string name="add_or_update_contact">Add / Update contact</string>
+    <string name="contact_name">Name</string>
+    <string name="contact_phone">Phone</string>
+    <string name="save_contact">Save</string>
+    <string name="call_now">One‑touch call</string>
+
+    <string name="danger_signs_intro">If you notice any of these, call immediately or visit the nearest health center.</string>
+    <string name="danger_sign_high_swelling">High swelling (hands/face)</string>
+    <string name="danger_sign_heavy_bleeding">Heavy bleeding</string>
+    <string name="danger_sign_severe_headache">Severe headache / blurred vision</string>
+    <string name="danger_sign_high_fever">High fever</string>
+    <string name="danger_sign_reduced_movement">Reduced baby movement</string>
+
+    <string name="nutrition_intro">Mother should include these foods daily (tick what you had today).</string>
+    <string name="food_ragi">Ragi</string>
+    <string name="food_greens">Greens (leafy vegetables)</string>
+    <string name="food_pulses">Pulses / Dal</string>
+    <string name="food_milk">Milk / Curd</string>
+    <string name="food_fruits">Fruits</string>
+    <string name="food_eggs">Eggs (if acceptable)</string>
+    <string name="food_nuts">Nuts / seeds</string>
+    <string name="food_water">Drink enough water</string>
+
+    <string name="weekly_kicks_intro">Kicks per hour (last 7 days)</string>
+    <string name="hour">Hour</string>
+    <string name="kicks">Kicks</string>
+
+    <string name="login_title">Welcome</string>
+    <string name="login_subtitle">Enter your name and phone to continue.</string>
+    <string name="login_button">Continue</string>
+
+    <string name="section_checkups">Next checkups</string>
+    <string name="no_checkups">No checkups saved yet</string>
+    <string name="add_checkup">Add checkup</string>
+    <string name="checkup_title">Title</string>
+    <string name="checkup_date">Date</string>
+    <string name="save">Save</string>
+
+    <string name="section_ai_advice">AI advice</string>
+    <string name="ai_hint">Ask a question about nutrition, danger signs, or checkups…</string>
+    <string name="send">Send</string>
+    <string name="ai_loading">Thinking…</string>
+    <string name="ai_offline_fallback">Gemini isn’t available right now. Showing offline advice.</string>
+    <string name="ai_error_prefix">AI error:</string>
+</resources>
